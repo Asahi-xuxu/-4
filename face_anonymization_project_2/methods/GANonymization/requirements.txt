@@ -1,0 +1,13 @@
+# Python 3.11; GPU torch/torchvision reused from D:/Anaconda/envs/pytorch
+torch==2.8.0
+torchvision==0.23.0
+numpy==1.26.4
+mediapipe==0.10.14
+opencv-contrib-python==4.10.0.84
+opencv-python==4.11.0.86
+pyarrow==18.1.0
+tensorflow==2.15.1
+retina-face==0.0.13
+jax==0.4.23
+jaxlib==0.4.23
+tensorboard==2.15.2

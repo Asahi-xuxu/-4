@@ -1,0 +1,11 @@
+{
+  "source": "https://huggingface.co/datasets/jxie/celeba-hq",
+  "mirror": "https://hf-mirror.com/datasets/jxie/celeba-hq",
+  "revision": "7ecc6a45edfb5483ccf2f7df1035d298ffe7c76b",
+  "count": 30000,
+  "dimensions": {
+    "1024x1024": 30000
+  },
+  "manifest_sha256": "c75558f660bd20acf4b0ad0b2cd136368d4d5d9062fcf47337ff12882a2ba760",
+  "note": "Public third-party CelebA-HQ mirror; original encoded image bytes preserved. Mirror train/validation labels are not a new experimental split. Source shard/row retained."
+}

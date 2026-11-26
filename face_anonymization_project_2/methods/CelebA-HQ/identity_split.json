@@ -1,0 +1,17 @@
+{
+  "seed": 20261108,
+  "manifest_sha256": "c75558f660bd20acf4b0ad0b2cd136368d4d5d9062fcf47337ff12882a2ba760",
+  "hq_map_sha256": "c560d8d6f0be2af91a32e29fb3545b5d7c42814753c3b06ef2059d7402339207",
+  "annotation_md5": "32bd1bd63d3c78cd57e08160ec5ed1e2",
+  "output_sha256": "dafdcedd105bdc94a6736cc501c6432804ba4b2a9770ba3d2394306f67e59d9c",
+  "identities": {
+    "train": 4973,
+    "val": 622,
+    "test": 622
+  },
+  "images": {
+    "test": 3026,
+    "train": 24095,
+    "val": 2879
+  }
+}

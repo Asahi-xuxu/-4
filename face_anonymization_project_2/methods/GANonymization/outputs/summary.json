@@ -1,0 +1,10 @@
+{
+  "finished": true,
+  "attempted": 30000,
+  "successful": 29677,
+  "failed": 323,
+  "audit": "all IDs covered exactly once; source SHA256 and output PNG CRC/size/mode verified",
+  "workers": 3,
+  "parallel_vs_serial_max_mean_difference": 0,
+  "pairs_sha256": "147cefa7e3ace9067b3db029bd90049f0c4321a605756755a008387e880de977"
+}

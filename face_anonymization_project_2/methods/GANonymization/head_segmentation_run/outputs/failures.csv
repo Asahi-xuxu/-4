@@ -1,0 +1,345 @@
+﻿pair_id,error
+chq_00214,"ValueError: Expected one face, detected 2"
+chq_00220,"ValueError: Expected one face, detected 2"
+chq_00263,"ValueError: Expected one face, detected 2"
+chq_00499,"ValueError: Expected one face, detected 2"
+chq_00577,"ValueError: Expected one face, detected 2"
+chq_00588,"ValueError: Expected one face, detected 2"
+chq_00913,"ValueError: Expected one face, detected 2"
+chq_00951,"ValueError: Expected one face, detected 2"
+chq_01039,"ValueError: Expected one face, detected 2"
+chq_01226,"ValueError: Expected one face, detected 2"
+chq_01586,"ValueError: Expected one face, detected 2"
+chq_02427,"ValueError: Expected one face, detected 2"
+chq_02499,"ValueError: Expected one face, detected 3"
+chq_02583,"ValueError: Expected one face, detected 2"
+chq_02650,"ValueError: Expected one face, detected 2"
+chq_02671,"ValueError: Expected one face, detected 2"
+chq_02800,ValueError: No facial landmarks detected
+chq_02838,"ValueError: Expected one face, detected 0"
+chq_02849,"ValueError: Expected one face, detected 2"
+chq_02941,"ValueError: Expected one face, detected 2"
+chq_03226,"ValueError: Expected one face, detected 2"
+chq_03307,"ValueError: Expected one face, detected 2"
+chq_03387,ValueError: No facial landmarks detected
+chq_03543,"ValueError: Expected one face, detected 0"
+chq_04065,"ValueError: Expected one face, detected 2"
+chq_04132,"ValueError: Expected one face, detected 2"
+chq_04188,"ValueError: Expected one face, detected 2"
+chq_04219,"ValueError: Expected one face, detected 3"
+chq_04243,"ValueError: Expected one face, detected 2"
+chq_04323,ValueError: No facial landmarks detected
+chq_04387,"ValueError: Expected one face, detected 2"
+chq_04392,ValueError: No facial landmarks detected
+chq_04425,"ValueError: Expected one face, detected 2"
+chq_04755,"ValueError: Expected one face, detected 2"
+chq_05042,"ValueError: Expected one face, detected 2"
+chq_05333,"ValueError: Expected one face, detected 2"
+chq_05380,"ValueError: Expected one face, detected 2"
+chq_05485,"ValueError: Expected one face, detected 2"
+chq_05895,"ValueError: Expected one face, detected 2"
+chq_06025,"ValueError: Expected one face, detected 2"
+chq_06083,"ValueError: Expected one face, detected 2"
+chq_06298,ValueError: No facial landmarks detected
+chq_06368,"ValueError: Expected one face, detected 3"
+chq_06395,"ValueError: Expected one face, detected 2"
+chq_06598,"ValueError: Expected one face, detected 2"
+chq_06682,"ValueError: Expected one face, detected 2"
+chq_06743,"ValueError: Expected one face, detected 2"
+chq_06817,"ValueError: Expected one face, detected 2"
+chq_06978,"ValueError: Expected one face, detected 2"
+chq_07426,"ValueError: Expected one face, detected 2"
+chq_07731,"ValueError: Expected one face, detected 2"
+chq_07751,"ValueError: Expected one face, detected 2"
+chq_07804,"ValueError: Expected one face, detected 2"
+chq_07807,"ValueError: Expected one face, detected 2"
+chq_07917,ValueError: No facial landmarks detected
+chq_07980,"ValueError: Expected one face, detected 2"
+chq_07983,"ValueError: Expected one face, detected 2"
+chq_08048,ValueError: No facial landmarks detected
+chq_08147,"ValueError: Expected one face, detected 2"
+chq_08154,"ValueError: Expected one face, detected 2"
+chq_08249,"ValueError: Expected one face, detected 2"
+chq_08552,"ValueError: Expected one face, detected 2"
+chq_08567,ValueError: No facial landmarks detected
+chq_08717,"ValueError: Expected one face, detected 2"
+chq_08729,ValueError: No facial landmarks detected
+chq_08798,"ValueError: Expected one face, detected 2"
+chq_08885,"ValueError: Expected one face, detected 2"
+chq_08920,"ValueError: Expected one face, detected 2"
+chq_09224,"ValueError: Expected one face, detected 2"
+chq_09273,"ValueError: Expected one face, detected 2"
+chq_09311,"ValueError: Expected one face, detected 2"
+chq_09329,"ValueError: Expected one face, detected 3"
+chq_09332,"ValueError: Expected one face, detected 2"
+chq_09459,"ValueError: Expected one face, detected 2"
+chq_09500,ValueError: No facial landmarks detected
+chq_09748,"ValueError: Expected one face, detected 0"
+chq_09930,"ValueError: Expected one face, detected 2"
+chq_09965,"ValueError: Expected one face, detected 0"
+chq_10038,"ValueError: Expected one face, detected 3"
+chq_10054,"ValueError: Expected one face, detected 2"
+chq_10059,"ValueError: Expected one face, detected 2"
+chq_10143,"ValueError: Expected one face, detected 2"
+chq_10174,"ValueError: Expected one face, detected 2"
+chq_10243,"ValueError: Expected one face, detected 2"
+chq_10305,"ValueError: Expected one face, detected 2"
+chq_10427,"ValueError: Expected one face, detected 2"
+chq_10827,"ValueError: Expected one face, detected 2"
+chq_10976,ValueError: No facial landmarks detected
+chq_11046,"ValueError: Expected one face, detected 2"
+chq_11057,ValueError: No facial landmarks detected
+chq_11072,"ValueError: Expected one face, detected 2"
+chq_11203,ValueError: No facial landmarks detected
+chq_11228,"ValueError: Expected one face, detected 2"
+chq_11349,"ValueError: Expected one face, detected 2"
+chq_11468,"ValueError: Expected one face, detected 2"
+chq_11594,"ValueError: Expected one face, detected 2"
+chq_11735,"ValueError: Expected one face, detected 2"
+chq_11973,"ValueError: Expected one face, detected 2"
+chq_12228,ValueError: No facial landmarks detected
+chq_12269,"ValueError: Expected one face, detected 2"
+chq_12384,"ValueError: Expected one face, detected 2"
+chq_12388,ValueError: No facial landmarks detected
+chq_12435,"ValueError: Expected one face, detected 2"
+chq_12438,"ValueError: Expected one face, detected 2"
+chq_12565,ValueError: No facial landmarks detected
+chq_12675,"ValueError: Expected one face, detected 2"
+chq_12702,"ValueError: Expected one face, detected 2"
+chq_12744,"ValueError: Expected one face, detected 2"
+chq_12780,"ValueError: Expected one face, detected 2"
+chq_12808,"ValueError: Expected one face, detected 2"
+chq_12828,"ValueError: Expected one face, detected 2"
+chq_12934,"ValueError: Expected one face, detected 2"
+chq_13073,"ValueError: Expected one face, detected 2"
+chq_13085,"ValueError: Expected one face, detected 3"
+chq_13354,"ValueError: Expected one face, detected 2"
+chq_13381,"ValueError: Expected one face, detected 2"
+chq_13997,"ValueError: Expected one face, detected 2"
+chq_14024,"ValueError: Expected one face, detected 2"
+chq_14069,"ValueError: Expected one face, detected 2"
+chq_14149,"ValueError: Expected one face, detected 2"
+chq_14208,ValueError: No facial landmarks detected
+chq_14273,"ValueError: Expected one face, detected 2"
+chq_14300,ValueError: No facial landmarks detected
+chq_14438,"ValueError: Expected one face, detected 2"
+chq_14482,"ValueError: Expected one face, detected 2"
+chq_14504,"ValueError: Expected one face, detected 2"
+chq_14512,"ValueError: Expected one face, detected 2"
+chq_14538,ValueError: No facial landmarks detected
+chq_14588,"ValueError: Expected one face, detected 2"
+chq_14697,ValueError: No facial landmarks detected
+chq_14793,"ValueError: Expected one face, detected 2"
+chq_15150,"ValueError: Expected one face, detected 3"
+chq_15268,"ValueError: Expected one face, detected 2"
+chq_15316,"ValueError: Expected one face, detected 2"
+chq_15361,"ValueError: Expected one face, detected 2"
+chq_15526,"ValueError: Expected one face, detected 2"
+chq_15597,"ValueError: Expected one face, detected 2"
+chq_15707,"ValueError: Expected one face, detected 2"
+chq_16115,"ValueError: Expected one face, detected 2"
+chq_16137,"ValueError: Expected one face, detected 2"
+chq_16291,ValueError: No facial landmarks detected
+chq_16360,"ValueError: Expected one face, detected 2"
+chq_16435,"ValueError: Expected one face, detected 2"
+chq_16453,ValueError: No facial landmarks detected
+chq_16531,"ValueError: Expected one face, detected 2"
+chq_16540,"ValueError: Expected one face, detected 2"
+chq_16556,ValueError: No facial landmarks detected
+chq_16722,"ValueError: Expected one face, detected 2"
+chq_16728,"ValueError: Expected one face, detected 2"
+chq_16824,"ValueError: Expected one face, detected 2"
+chq_17004,"ValueError: Expected one face, detected 2"
+chq_17072,"ValueError: Expected one face, detected 2"
+chq_17118,"ValueError: Expected one face, detected 3"
+chq_17150,"ValueError: Expected one face, detected 3"
+chq_17178,"ValueError: Expected one face, detected 2"
+chq_17390,"ValueError: Expected one face, detected 2"
+chq_17396,"ValueError: Expected one face, detected 2"
+chq_17422,"ValueError: Expected one face, detected 2"
+chq_17425,"ValueError: Expected one face, detected 2"
+chq_17502,"ValueError: Expected one face, detected 0"
+chq_17517,"ValueError: Expected one face, detected 2"
+chq_17631,"ValueError: Expected one face, detected 2"
+chq_17750,"ValueError: Expected one face, detected 2"
+chq_17824,"ValueError: Expected one face, detected 2"
+chq_17894,"ValueError: Expected one face, detected 2"
+chq_18062,ValueError: No facial landmarks detected
+chq_18166,"ValueError: Expected one face, detected 3"
+chq_18490,"ValueError: Expected one face, detected 2"
+chq_18525,"ValueError: Expected one face, detected 2"
+chq_18552,"ValueError: Expected one face, detected 2"
+chq_18562,"ValueError: Expected one face, detected 2"
+chq_18634,"ValueError: Expected one face, detected 2"
+chq_18705,"ValueError: Expected one face, detected 2"
+chq_18832,ValueError: No facial landmarks detected
+chq_18896,"ValueError: Expected one face, detected 2"
+chq_18902,"ValueError: Expected one face, detected 2"
+chq_18959,"ValueError: Expected one face, detected 2"
+chq_19033,"ValueError: Expected one face, detected 2"
+chq_19127,"ValueError: Expected one face, detected 2"
+chq_19301,ValueError: No facial landmarks detected
+chq_19344,"ValueError: Expected one face, detected 3"
+chq_19374,"ValueError: Expected one face, detected 2"
+chq_19404,"ValueError: Expected one face, detected 2"
+chq_19424,ValueError: No facial landmarks detected
+chq_19425,"ValueError: Expected one face, detected 2"
+chq_19567,ValueError: No facial landmarks detected
+chq_19583,"ValueError: Expected one face, detected 2"
+chq_19667,"ValueError: Expected one face, detected 2"
+chq_19889,"ValueError: Expected one face, detected 2"
+chq_19900,ValueError: No facial landmarks detected
+chq_19991,ValueError: No facial landmarks detected
+chq_20021,"ValueError: Expected one face, detected 2"
+chq_20053,ValueError: No facial landmarks detected
+chq_20253,"ValueError: Expected one face, detected 2"
+chq_20260,"ValueError: Expected one face, detected 2"
+chq_20275,ValueError: No facial landmarks detected
+chq_20277,ValueError: No facial landmarks detected
+chq_20358,"ValueError: Expected one face, detected 2"
+chq_20369,ValueError: No facial landmarks detected
+chq_20466,"ValueError: Expected one face, detected 2"
+chq_20470,ValueError: No facial landmarks detected
+chq_20482,"ValueError: Expected one face, detected 2"
+chq_20599,"ValueError: Expected one face, detected 2"
+chq_20677,"ValueError: Expected one face, detected 2"
+chq_20691,"ValueError: Expected one face, detected 2"
+chq_20701,ValueError: No facial landmarks detected
+chq_20775,"ValueError: Expected one face, detected 2"
+chq_20798,"ValueError: Expected one face, detected 2"
+chq_20934,"ValueError: Expected one face, detected 2"
+chq_21127,"ValueError: Expected one face, detected 2"
+chq_21161,ValueError: No facial landmarks detected
+chq_21386,"ValueError: Expected one face, detected 2"
+chq_21452,"ValueError: Expected one face, detected 2"
+chq_21468,"ValueError: Expected one face, detected 2"
+chq_21495,"ValueError: Expected one face, detected 2"
+chq_21505,"ValueError: Expected one face, detected 2"
+chq_21550,"ValueError: Expected one face, detected 2"
+chq_21567,"ValueError: Expected one face, detected 3"
+chq_21659,"ValueError: Expected one face, detected 2"
+chq_21660,"ValueError: Expected one face, detected 2"
+chq_21662,"ValueError: Expected one face, detected 0"
+chq_21811,"ValueError: Expected one face, detected 2"
+chq_21829,ValueError: No facial landmarks detected
+chq_21966,"ValueError: Expected one face, detected 2"
+chq_21972,"ValueError: Expected one face, detected 3"
+chq_21985,"ValueError: Expected one face, detected 2"
+chq_22028,"ValueError: Expected one face, detected 3"
+chq_22068,"ValueError: Expected one face, detected 2"
+chq_22144,"ValueError: Expected one face, detected 2"
+chq_22214,"ValueError: Expected one face, detected 2"
+chq_22356,"ValueError: Expected one face, detected 2"
+chq_22367,"ValueError: Expected one face, detected 2"
+chq_22420,"ValueError: Expected one face, detected 2"
+chq_22518,"ValueError: Expected one face, detected 3"
+chq_22690,"ValueError: Expected one face, detected 2"
+chq_22749,ValueError: No facial landmarks detected
+chq_22874,"ValueError: Expected one face, detected 0"
+chq_22951,"ValueError: Expected one face, detected 0"
+chq_23055,"ValueError: Expected one face, detected 3"
+chq_23249,ValueError: No facial landmarks detected
+chq_23308,"ValueError: Expected one face, detected 2"
+chq_23356,ValueError: No facial landmarks detected
+chq_23365,"ValueError: Expected one face, detected 2"
+chq_23383,ValueError: No facial landmarks detected
+chq_23443,"ValueError: Expected one face, detected 2"
+chq_23479,ValueError: No facial landmarks detected
+chq_23605,"ValueError: Expected one face, detected 2"
+chq_23666,ValueError: No facial landmarks detected
+chq_23669,ValueError: No facial landmarks detected
+chq_23797,ValueError: No facial landmarks detected
+chq_23902,"ValueError: Expected one face, detected 2"
+chq_23945,"ValueError: Expected one face, detected 2"
+chq_23983,"ValueError: Expected one face, detected 2"
+chq_24080,"ValueError: Expected one face, detected 2"
+chq_24193,ValueError: No facial landmarks detected
+chq_24223,"ValueError: Expected one face, detected 2"
+chq_24524,ValueError: No facial landmarks detected
+chq_24694,"ValueError: Expected one face, detected 2"
+chq_24793,"ValueError: Expected one face, detected 2"
+chq_24824,"ValueError: Expected one face, detected 2"
+chq_24850,ValueError: No facial landmarks detected
+chq_24871,"ValueError: Expected one face, detected 3"
+chq_24884,"ValueError: Expected one face, detected 2"
+chq_24915,ValueError: No facial landmarks detected
+chq_25043,ValueError: No facial landmarks detected
+chq_25135,"ValueError: Expected one face, detected 2"
+chq_25225,ValueError: No facial landmarks detected
+chq_25263,"ValueError: Expected one face, detected 2"
+chq_25426,"ValueError: Expected one face, detected 2"
+chq_25430,"ValueError: Expected one face, detected 2"
+chq_25517,ValueError: No facial landmarks detected
+chq_25580,ValueError: No facial landmarks detected
+chq_25665,"ValueError: Expected one face, detected 2"
+chq_25894,"ValueError: Expected one face, detected 2"
+chq_25901,"ValueError: Expected one face, detected 2"
+chq_25914,"ValueError: Expected one face, detected 2"
+chq_25980,"ValueError: Expected one face, detected 2"
+chq_26013,"ValueError: Expected one face, detected 2"
+chq_26059,"ValueError: Expected one face, detected 2"
+chq_26084,"ValueError: Expected one face, detected 2"
+chq_26201,"ValueError: Expected one face, detected 2"
+chq_26233,ValueError: No facial landmarks detected
+chq_26243,ValueError: No facial landmarks detected
+chq_26253,"ValueError: Expected one face, detected 2"
+chq_26389,"ValueError: Expected one face, detected 2"
+chq_26445,"ValueError: Expected one face, detected 2"
+chq_26501,"ValueError: Expected one face, detected 2"
+chq_26549,"ValueError: Expected one face, detected 2"
+chq_26571,"ValueError: Expected one face, detected 2"
+chq_26720,"ValueError: Expected one face, detected 2"
+chq_26751,"ValueError: Expected one face, detected 2"
+chq_26799,"ValueError: Expected one face, detected 2"
+chq_26874,"ValueError: Expected one face, detected 2"
+chq_26884,"ValueError: Expected one face, detected 2"
+chq_26893,ValueError: No facial landmarks detected
+chq_26899,"ValueError: Expected one face, detected 2"
+chq_26916,"ValueError: Expected one face, detected 2"
+chq_26973,ValueError: No facial landmarks detected
+chq_27070,ValueError: No facial landmarks detected
+chq_27207,ValueError: No facial landmarks detected
+chq_27220,"ValueError: Expected one face, detected 2"
+chq_27221,ValueError: No facial landmarks detected
+chq_27427,"ValueError: Expected one face, detected 2"
+chq_27445,"ValueError: Expected one face, detected 2"
+chq_27449,"ValueError: Expected one face, detected 2"
+chq_27465,"ValueError: Expected one face, detected 2"
+chq_27496,ValueError: No facial landmarks detected
+chq_27528,"ValueError: Expected one face, detected 2"
+chq_27535,"ValueError: Expected one face, detected 2"
+chq_27550,"ValueError: Expected one face, detected 2"
+chq_27566,"ValueError: Expected one face, detected 2"
+chq_27601,"ValueError: Expected one face, detected 2"
+chq_27758,"ValueError: Expected one face, detected 2"
+chq_27778,"ValueError: Expected one face, detected 3"
+chq_27927,ValueError: No facial landmarks detected
+chq_27949,"ValueError: Expected one face, detected 2"
+chq_27951,ValueError: No facial landmarks detected
+chq_28026,"ValueError: Expected one face, detected 2"
+chq_28481,"ValueError: Expected one face, detected 2"
+chq_28662,"ValueError: Expected one face, detected 2"
+chq_29029,"ValueError: Expected one face, detected 2"
+chq_29037,"ValueError: Expected one face, detected 2"
+chq_29089,ValueError: No facial landmarks detected
+chq_29133,ValueError: No facial landmarks detected
+chq_29172,ValueError: No facial landmarks detected
+chq_29268,"ValueError: Expected one face, detected 2"
+chq_29273,"ValueError: Expected one face, detected 2"
+chq_29278,ValueError: No facial landmarks detected
+chq_29302,ValueError: No facial landmarks detected
+chq_29379,"ValueError: Expected one face, detected 3"
+chq_29381,"ValueError: Expected one face, detected 2"
+chq_29461,"ValueError: Expected one face, detected 2"
+chq_29516,ValueError: No facial landmarks detected
+chq_29572,"ValueError: Expected one face, detected 2"
+chq_29575,ValueError: No facial landmarks detected
+chq_29676,ValueError: No facial landmarks detected
+chq_29767,"ValueError: Expected one face, detected 4"
+chq_29836,"ValueError: Expected one face, detected 2"
+chq_29851,ValueError: No facial landmarks detected
+chq_29893,ValueError: No facial landmarks detected
+chq_29912,"ValueError: Expected one face, detected 2"
+chq_29966,"ValueError: Expected one face, detected 2"
+chq_29972,"ValueError: Expected one face, detected 2"
+chq_29983,"ValueError: Expected one face, detected 2"

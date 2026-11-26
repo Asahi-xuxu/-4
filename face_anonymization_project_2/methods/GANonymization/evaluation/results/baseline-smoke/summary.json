@@ -1,0 +1,63 @@
+{
+  "seed": 20261108,
+  "sampled_inputs": 50,
+  "common_delivered_inputs": 29648,
+  "manifest_sha256": "c75558f660bd20acf4b0ad0b2cd136368d4d5d9062fcf47337ff12882a2ba760",
+  "pairs_sha256": {
+    "B0": "40dadb37184c2e13be3be1c65fcb67b9460a34771e24307a586a09f3581f4c94",
+    "B1": "147cefa7e3ace9067b3db029bd90049f0c4321a605756755a008387e880de977"
+  },
+  "device": "cuda",
+  "torch_version": "2.8.0+cu126",
+  "ort_version": "1.23.2",
+  "methods": {
+    "B0": {
+      "delivered_pairs": 29656,
+      "generation_coverage": 0.9885333333333334,
+      "generation_failures": 344,
+      "original_evaluation_failures": 0,
+      "anonymized_evaluation_failures": 0,
+      "arcface": {
+        "valid_pairs": 50,
+        "common_valid_pairs": 50,
+        "mean_cosine": 0.10695252891629935,
+        "median_cosine": 0.1042778417468071
+      },
+      "adaface": {
+        "valid_pairs": 50,
+        "common_valid_pairs": 50,
+        "mean_cosine": 0.15501874279230832,
+        "median_cosine": 0.14885734021663666
+      },
+      "poster": {
+        "valid_pairs": 50,
+        "common_valid_pairs": 50,
+        "expression_consistency_rate": 0.68
+      }
+    },
+    "B1": {
+      "delivered_pairs": 29677,
+      "generation_coverage": 0.9892333333333333,
+      "generation_failures": 323,
+      "original_evaluation_failures": 0,
+      "anonymized_evaluation_failures": 0,
+      "arcface": {
+        "valid_pairs": 50,
+        "common_valid_pairs": 50,
+        "mean_cosine": 0.10835769657976925,
+        "median_cosine": 0.10178391635417938
+      },
+      "adaface": {
+        "valid_pairs": 50,
+        "common_valid_pairs": 50,
+        "mean_cosine": 0.15125623948872088,
+        "median_cosine": 0.144036702811718
+      },
+      "poster": {
+        "valid_pairs": 50,
+        "common_valid_pairs": 50,
+        "expression_consistency_rate": 0.68
+      }
+    }
+  }
+}

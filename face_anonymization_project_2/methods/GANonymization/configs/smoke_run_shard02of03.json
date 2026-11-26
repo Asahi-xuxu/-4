@@ -1,0 +1,15 @@
+{
+  "upstream_commit": "7dbe45e3b172670ff59be982c662749165ab5ced",
+  "checkpoint_sha256": "eba49bd525033b55022a91d6b4398ab088b51339fd6895db7afdd648d776eec9",
+  "device": "cuda:0",
+  "input_size": 512,
+  "preprocessing": "official RetinaFace.extract_faces(align=True), zero-padding/LANCZOS, FaceMesh478 white single pixels",
+  "multiple_faces": "reject ambiguous multiple detections",
+  "no_landmarks": "failure, do not substitute average face",
+  "output": "RGB PNG 512x512",
+  "generator": "unmodified upstream GeneratorUNet, eval(), float32",
+  "threads": 2,
+  "shard_index": 2,
+  "shards": 3,
+  "selected_records_sha256": "c45aea5f28604b564bb31fb7bad2523a5e6ba5984c5489a2be75c86093ba54de"
+}

@@ -1,0 +1,9 @@
+{
+  "finished": true,
+  "attempted": 15,
+  "successful": 15,
+  "failed": 0,
+  "audit": "all IDs covered exactly once; source SHA256 and output PNG CRC/size/mode verified",
+  "workers": 3,
+  "parallel_vs_serial_max_mean_difference": 0
+}
