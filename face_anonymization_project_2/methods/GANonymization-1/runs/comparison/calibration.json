@@ -1,0 +1,10 @@
+{
+  "threshold": 0.19584886729717255,
+  "target_far": 0.01,
+  "measured_far": 0.009999813499578679,
+  "genuine_acceptance": 0.9562069574430514,
+  "positive_pairs": 11326,
+  "negative_pairs": 4128677,
+  "valid_images": 2878,
+  "attempted_images": 2879
+}

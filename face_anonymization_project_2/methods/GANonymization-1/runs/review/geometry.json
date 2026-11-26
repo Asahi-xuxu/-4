@@ -1,0 +1,23 @@
+{
+  "train": {
+    "attempted": 2000,
+    "valid": 2000,
+    "failures": {},
+    "mean_landmark_displacement_px": 1.9047735929489136,
+    "mouth_aperture_pearson": 0.9992390520033099
+  },
+  "val": {
+    "attempted": 400,
+    "valid": 400,
+    "failures": {},
+    "mean_landmark_displacement_px": 2.037844181060791,
+    "mouth_aperture_pearson": 0.9981982460667854
+  },
+  "test": {
+    "attempted": 600,
+    "valid": 600,
+    "failures": {},
+    "mean_landmark_displacement_px": 1.978990912437439,
+    "mouth_aperture_pearson": 0.9988349309839721
+  }
+}
