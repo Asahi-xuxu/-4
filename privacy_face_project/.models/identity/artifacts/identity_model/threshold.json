@@ -1,0 +1,13 @@
+{
+  "calibration_split": "train+val",
+  "positive_pairs": 3150,
+  "negative_pairs": 50000,
+  "positive_similarity_mean": 0.5594760727749339,
+  "negative_similarity_mean": 0.01029262651955476,
+  "threshold": 0.2369057685136795,
+  "roc_auc": 0.9907070222222222,
+  "true_positive_rate": 0.9812698412698413,
+  "false_positive_rate": 0.00098,
+  "equal_error_rate": 0.017110158730158753,
+  "decision_rule": "same identity when cosine_similarity >= threshold"
+}

@@ -1,0 +1,2 @@
+privacy_face_project/.models/identity/**/*.onnx filter=lfs diff=lfs merge=lfs -text
+privacy_face_project/.models/identity/**/*.joblib filter=lfs diff=lfs merge=lfs -text
