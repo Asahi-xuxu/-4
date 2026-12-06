@@ -6,10 +6,10 @@ from datetime import datetime
 from pathlib import Path
 
 from privacy_face.core import (
-    PROJECT_ROOT,
     evaluate_emotion_directory,
     evaluate_identity_directory,
 )
+from privacy_face.config import path as configured_path
 
 
 def parse_args() -> argparse.Namespace:
@@ -76,8 +76,7 @@ def main() -> None:
         )
 
     report_path = Path(args.output).expanduser() if args.output else (
-        PROJECT_ROOT
-        / "outputs"
+        configured_path("outputs", "outputs")
         / f"{args.task}_{datetime.now():%Y%m%d_%H%M%S}.json"
     )
     report_path.parent.mkdir(parents=True, exist_ok=True)

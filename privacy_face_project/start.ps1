@@ -2,12 +2,27 @@ $ErrorActionPreference = "Stop"
 
 $ProjectRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $VenvPython = Join-Path $ProjectRoot ".venv\Scripts\python.exe"
+$Requirements = Join-Path $ProjectRoot "requirements.txt"
+$InstallMarker = Join-Path $ProjectRoot ".venv\requirements-installed.sha256"
+$RequirementsHash = (Get-FileHash -LiteralPath $Requirements -Algorithm SHA256).Hash
 
 if (-not (Test-Path -LiteralPath $VenvPython)) {
     python -m venv (Join-Path $ProjectRoot ".venv")
+    if ($LASTEXITCODE -ne 0) {
+        throw "Failed to create the application virtual environment."
+    }
+}
+
+if (-not (Test-Path -LiteralPath $InstallMarker) -or
+    (Get-Content -LiteralPath $InstallMarker -Raw).Trim() -ne $RequirementsHash) {
+    # A failed pip run must be retried even if it already created the venv.
     & $VenvPython -m pip install --default-timeout 120 `
         --index-url https://pypi.tuna.tsinghua.edu.cn/simple `
-        -r (Join-Path $ProjectRoot "requirements.txt")
+        -r $Requirements
+    if ($LASTEXITCODE -ne 0) {
+        throw "Dependency installation failed. Run start.ps1 again to retry."
+    }
+    Set-Content -LiteralPath $InstallMarker -Value $RequirementsHash -Encoding ASCII
 }
 
 $env:DEEPFACE_HOME = Join-Path $ProjectRoot ".models\deepface"
@@ -25,3 +40,6 @@ if (Test-Path -LiteralPath $GanVenv) {
 
 Write-Host "Starting local application at http://127.0.0.1:7860"
 & $VenvPython "app.py"
+if ($LASTEXITCODE -ne 0) {
+    throw "The application exited with code $LASTEXITCODE."
+}

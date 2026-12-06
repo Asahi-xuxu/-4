@@ -98,14 +98,16 @@ def anonymize(
     tensor = transform(landmarks).unsqueeze(0)
     torch.set_num_threads(max(1, min(8, os.cpu_count() or 1)))
 
+    target_device = torch.device(device)
     model = Pix2Pix.load_from_checkpoint(
         checkpoint_path=str(checkpoint),
         map_location=torch.device("cpu"),
-        device="cpu",
+        device=str(target_device),
     )
+    model.to(target_device)
     model.eval()
     with torch.inference_mode():
-        generated = model(tensor.to(device))
+        generated = model(tensor.to(target_device))
     output = torch.squeeze(generated.detach().cpu(), 0)
     output = (output + 1) / 2
     output = torch.clamp(output, 0, 1)

@@ -5,7 +5,8 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from privacy_face.core import PROJECT_ROOT, analyze_image_pair, save_image
+from privacy_face.core import analyze_image_pair, save_image
+from privacy_face.config import path as configured_path
 
 
 def parse_args() -> argparse.Namespace:
@@ -16,7 +17,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output",
         default="",
-        help="Output image path. Defaults to works/outputs/<name>_anon.jpg.",
+        help="Output image path. Defaults to the outputs directory in config.json.",
     )
     parser.add_argument(
         "--method",
@@ -40,8 +41,7 @@ def main() -> None:
     else:
         stamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
         output_path = (
-            PROJECT_ROOT
-            / "outputs"
+            configured_path("outputs", "outputs")
             / f"{input_path.stem}_{args.method}_{stamp}.jpg"
         )
 

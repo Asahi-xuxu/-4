@@ -22,9 +22,11 @@ from privacy_face.core import (
     save_image,
 )
 
+from privacy_face.config import path as configured_path
+
 
 DEFAULT_IMAGE = PROJECT_ROOT / "assets" / "smiling_sample.jpg"
-OUTPUT_ROOT = PROJECT_ROOT / "outputs"
+OUTPUT_ROOT = configured_path("outputs", "outputs")
 OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
 GAN_VENV = PROJECT_ROOT / ".venv-gan"
 GAN_RUNTIME = (
