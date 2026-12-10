@@ -584,11 +584,11 @@ with gr.Blocks(title="隐私保护人脸表情识别") as demo:
             - 输出目录：`{OUTPUT_ROOT}`
             - 匿名化基线：OpenCV 马赛克、高斯模糊、遮挡与双边纹理抑制
             - 身份模型：DeepFace ArcFace
-            - 表情模型：DeepFace 内置七类表情模型
+            - 表情模型：FER2013 八分支融合（配置见 config.json 的 emotion）
             - 高保真模型源码：`{PROJECT_ROOT / "vendor" / "GANonymization"}`
 
-            当前页面完全在本地运行，不上传图片。第一次加载 ArcFace 和表情模型
-            时需要联网下载权重，之后可离线使用。
+            当前页面完全在本地运行，不上传图片。首次使用 ArcFace 可能联网下载；
+            八分支表情权重随仓库通过 Git LFS 获取，运行时不自动下载。
 
             **研究限制**：马赛克和模糊是隐私基线，不是最终的高保真匿名化方法。
             GANonymization 需要独立的 Python 3.8 环境和预训练模型，待基础流程

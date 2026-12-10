@@ -1,0 +1,24 @@
+{
+  "unit": "absolute percentage points except integer image counts",
+  "fear_sad_each": {
+    "recall_min_gain_pp": 2,
+    "f1_min_gain_pp": 0.5,
+    "precision_max_drop_pp": 1
+  },
+  "overall": {
+    "accuracy_max_drop_pp": 0.2,
+    "macro_f1_min_gain_pp": 0.3
+  },
+  "angry_neutral_each": {
+    "precision_recall_f1_max_drop_pp": 1
+  },
+  "happy_surprise_each": {
+    "precision_recall_f1_max_drop_pp": 0.5
+  },
+  "disgust": {
+    "tp_max_net_loss_images": 1,
+    "fp_max_increase_images": 1,
+    "f1_max_drop_pp": 2
+  },
+  "rules": "same locked thresholds on primary full PublicTest; sensitivity subset descriptive; compare both official original fusion and original branch with same calibration procedure; no deployment"
+}

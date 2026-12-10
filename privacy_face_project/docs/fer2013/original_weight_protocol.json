@@ -1,0 +1,65 @@
+{
+  "scope": "User-authorized eight-branch weight adjustment and PublicTest cached evaluation only; zero training/inference/PrivateTest/deployment",
+  "members": [
+    "yolo",
+    "resnet34",
+    "cnn_noweight",
+    "cnn_weighted",
+    "efficientnet_b0",
+    "ddamfnpp",
+    "resnet18_new40",
+    "resnet18_new60"
+  ],
+  "formula": "(1-gamma)*((1-beta)*(alpha*P_YOLO+(1-alpha)*P_legacy)+beta*P_DDAM)+gamma*(rho*P_R18_40+(1-rho)*P_R18_60)",
+  "fixed_legacy_internal_weights": [
+    0.2,
+    0.4,
+    0.2,
+    0.2
+  ],
+  "grid": {
+    "alpha": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "beta": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "gamma": [
+      0.02,
+      0.05,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "rho": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "strict_eight_positive_candidates": 375,
+    "additional_formal_fallback": 1
+  },
+  "temperatures_fixed": {
+    "YOLO": 2,
+    "DDAM": 1.4684521640006252,
+    "two_new_ResNet18": 1,
+    "legacy": "unchanged archived probabilities"
+  },
+  "preprocessing_TTA_checkpoints": "All fixed to previous selected caches; no refitting temperature or selecting epochs",
+  "folds": "Existing pixel-group fivefold; each held-out fold excluded from weight selection",
+  "fit_eligibility": "Against formal on other4folds: Accuracy>=-0.2pp; fear/sad precision>=-1pp; angry/neutral PRF>=-1pp; happy/surprise PRF>=-0.5pp; disgust F1>=-2pp and TP net loss/FP increase<=floor(n_fit/3589)=0. Require Macro-F1>formal+1e-12. Fit protection does not relax final fear/sad targets.",
+  "selection": "Highest Macro-F1 within1e-12; then highest mean fear/sad F1 within1e-12; then smallest L1 to preceding fixed-eight weights; then earliest deterministic candidate index. No eligible improvement -> formal index0, explicitly reported.",
+  "fullPublic_reference": "Separately run exactly same selection on all PublicTest; scaled count allowance floor(3589/3589)=1. Concrete research weights only; its scores are resubstitution, not cross-fitted or blind. FullPublic reference cannot replace fold results.",
+  "final_acceptance": "All original locked_thresholds on full concatenated predictions; no relaxed thresholds; subset sensitivity descriptive only",
+  "bootstrap": "2000 paired pixel-group replicates seed20261208; fixed predictions vs formal and vs previous eight and six; 3309 noTraining-pixel-overlap subset without refitting",
+  "bias": "Only weights are cross-fitted. Both new checkpoints and historical DDAM temperature/checkpoint were selected using full PublicTest; grid follows exposed prior results. Cross-fitting weights does NOT remove upstream or historical selection leakage/bias. Fixed-prediction bootstrap excludes training randomness, historical design/selection bias and all calibration/selection estimation uncertainty. Not a fresh blind test.",
+  "failure": "Preserve evidence; no post-result grid expansion, no source edits, no training or PrivateTest fallback"
+}

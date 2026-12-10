@@ -1,5 +1,9 @@
 {
   "paths": {
     "outputs": "outputs"
+  },
+  "emotion": {
+    "backend": "fer2013_eight",
+    "device": "cpu"
   }
 }

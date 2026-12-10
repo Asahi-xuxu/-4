@@ -1,3 +1,6 @@
 privacy_face_project/.models/identity/**/*.onnx filter=lfs diff=lfs merge=lfs -text
 privacy_face_project/.models/identity/**/*.joblib filter=lfs diff=lfs merge=lfs -text
 privacy_face_project/.models/identity/artifacts/identity_model/threshold.json -text
+
+privacy_face_project/.models/emotion/weights/*.pt filter=lfs diff=lfs merge=lfs -text
+privacy_face_project/.models/emotion/weights/*.pth filter=lfs diff=lfs merge=lfs -text

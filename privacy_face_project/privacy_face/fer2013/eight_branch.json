@@ -1,0 +1,96 @@
+{
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "sad",
+    "surprise",
+    "neutral"
+  ],
+  "formal_root": ".",
+  "ddam_upstream": "ddam",
+  "ddam_temperature": 1.4684521640006252,
+  "members": [
+    {
+      "name": "resnet34",
+      "checkpoint": "../../.models/emotion/weights/resnet34.pt",
+      "sha256": "735dded8aeafa50f239a144ed6aece95d3774629b26c67cc545b84022baab35e",
+      "new_substitute_not_original_recovery": false
+    },
+    {
+      "name": "cnn_noweight",
+      "checkpoint": "../../.models/emotion/weights/cnn_noweight.pt",
+      "sha256": "e58c5f3c04730465f40f0553453e000bf50441972af3e053c087f16e1b6ac1ec",
+      "new_substitute_not_original_recovery": false
+    },
+    {
+      "name": "cnn_weighted",
+      "checkpoint": "../../.models/emotion/weights/cnn_weighted.pt",
+      "sha256": "56dbe7ae1951229178663e76fffb8ba2d26b32458566b0d8516ebf5d4af7ace0",
+      "new_substitute_not_original_recovery": false
+    },
+    {
+      "name": "efficientnet_b0",
+      "checkpoint": "../../.models/emotion/weights/efficientnet_b0.pt",
+      "sha256": "5da729ab5fe7e2626e3468935bd86e4f8e04db07200a05a40f2d8745bb5b8a86",
+      "new_substitute_not_original_recovery": false
+    },
+    {
+      "name": "yolo",
+      "checkpoint": "../../.models/emotion/weights/yolo.pt",
+      "sha256": "7dd6aff56ba5fb0d319da4430232248914cd13f17440181319f8fa913634e4b0",
+      "new_substitute_not_original_recovery": false
+    },
+    {
+      "name": "ddamfnpp",
+      "checkpoint": "../../.models/emotion/weights/ddamfnpp.pth",
+      "sha256": "61d239159eb647f7733c34379aef0206de676fcaaa1cdb23abb2a4070cb809d8",
+      "new_substitute_not_original_recovery": false
+    },
+    {
+      "name": "resnet18_new40",
+      "checkpoint": "../../.models/emotion/weights/resnet18_new40.pt",
+      "sha256": "0f61b4bf854631ebdc2bfe9e1be5e50d0f06a17de66e61fac80a3027afae7275",
+      "new_substitute_not_original_recovery": true
+    },
+    {
+      "name": "resnet18_new60",
+      "checkpoint": "../../.models/emotion/weights/resnet18_new60.pt",
+      "sha256": "699e5fb19d912a7e6f3c9f479456d5a894c6b21b3b06e03788fec92532ec94dc",
+      "new_substitute_not_original_recovery": true
+    }
+  ],
+  "status": "retained_research_configuration_not_deployed",
+  "weight_origin": "FullPublic reference selected from prelocked375 positive-eight grid; NOT held-out, not deployed",
+  "weights_formal": {
+    "yolo": 0.4,
+    "resnet34": 0.12,
+    "cnn_noweight": 0.24,
+    "cnn_weighted": 0.12,
+    "efficientnet_b0": 0.12
+  },
+  "weights_six": {
+    "yolo": 0.28,
+    "resnet34": 0.084,
+    "cnn_noweight": 0.168,
+    "cnn_weighted": 0.084,
+    "efficientnet_b0": 0.084,
+    "ddamfnpp": 0.3
+  },
+  "weights_eight": {
+    "yolo": 0.285,
+    "resnet34": 0.038000000000000006,
+    "cnn_noweight": 0.07600000000000001,
+    "cnn_weighted": 0.038000000000000006,
+    "efficientnet_b0": 0.038000000000000006,
+    "ddamfnpp": 0.475,
+    "resnet18_new40": 0.025,
+    "resnet18_new60": 0.025
+  },
+  "distinct_resnet18_network_states": true,
+  "eight_PublicTest_not_heldout": "PublicTest selected checkpoints and historically selected sixbranch calibration; fixed8 scores are development descriptions, not unbiased OOF or independent final test.",
+  "selection_protocol": "../../docs/fer2013/original_weight_protocol.json",
+  "fallback_formal": false,
+  "path_base": "package root containing this config"
+}

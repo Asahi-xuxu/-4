@@ -261,7 +261,19 @@ def _largest_face_crop(
 
 
 def analyze_emotion(image: str | Path | np.ndarray) -> dict:
-    """Return the dominant emotion and all seven confidence values."""
+    """Predict a cropped face; retain percent-valued label/confidence/scores."""
+    from .emotion import analyze_emotions
+    return analyze_emotions([image])[0]
+
+
+def analyze_emotions(images: Iterable[str | Path | np.ndarray]) -> list[dict]:
+    """Batch cropped faces using the same selected backend."""
+    from .emotion import analyze_emotions as predict
+    return predict(images)
+
+
+def _analyze_emotion_deepface(image: str | Path | np.ndarray) -> dict:
+    """Explicit legacy backend, selected only through config.json."""
     DeepFace = _deepface()
     bgr = _model_input(image)
     with _MODEL_LOCK:
@@ -370,8 +382,9 @@ def compare_image_pair(
     original_crop = _largest_face_crop(original_rgb, original_faces[0])
     anonymized_crop = _largest_face_crop(anonymized_rgb, anonymized_box)
 
-    original_emotion = analyze_emotion(original_crop)
-    anonymized_emotion = analyze_emotion(anonymized_crop)
+    original_emotion, anonymized_emotion = analyze_emotions(
+        [original_crop, anonymized_crop]
+    )
     original_embedding = extract_identity_embedding(original_crop, identity_model)
     anonymized_embedding = extract_identity_embedding(
         anonymized_crop, identity_model
@@ -638,8 +651,9 @@ def evaluate_emotion_directory(
             continue
         original_crop = _largest_face_crop(original_rgb, faces[0])
         anonymized_crop = _largest_face_crop(anonymized_rgb, faces[0])
-        original_result = analyze_emotion(original_crop)
-        anonymized_result = analyze_emotion(anonymized_crop)
+        original_result, anonymized_result = analyze_emotions(
+            [original_crop, anonymized_crop]
+        )
         consistent = original_result["label"] == anonymized_result["label"]
         same_prediction += int(consistent)
 

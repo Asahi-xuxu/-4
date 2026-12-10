@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "python_unit_and_regression_tests": 10,
+  "startup_regression_scripts": "start.ps1 and setup_gan.ps1 passed creation/install failure,retry,cache and requirements-change tests without actual installation",
+  "runtime": {
+    "status": "passed",
+    "fixture_split": "PublicTest",
+    "fixed_indices": [
+      0,
+      3588
+    ],
+    "model_members": 8,
+    "actual_image_model_instances": 16,
+    "device": "cpu",
+    "weights_sha256_unchanged": true,
+    "max_probability_difference_vs_existing_reference": 4.5505632932263396e-05,
+    "predeclared_max_difference": 0.0005,
+    "argmax_mismatches": 0,
+    "percent_contract_passed": true,
+    "seconds": 6.398431100002199,
+    "training_steps": 0,
+    "new_calibration_or_weight_search": false,
+    "PrivateTest_reads": 0,
+    "limitation": "Two fixed fixture interface smoke only; not dataset accuracy or anonymity evaluation."
+  },
+  "test_environments": {
+    "unit_and_startup": "existing .review-venv; OpenCV4.10 cascade file available",
+    "real_CPU_inference": "existing FER venv Python3.11.15 torch2.13.0+cu130 torchvision0.28.0+cu130 numpy2.4.6 ultralytics8.4.185"
+  },
+  "earlier_environment_failure": "Initial full suite in FER venv lacked the existing cv2 cascade resource; same unchanged detection test passed in .review-venv. No environment installation or original detection code modification.",
+  "not_verified": [
+    "fresh installation of entire Gradio/TensorFlow application requirements",
+    "GPU inference for this interface",
+    "complete end-to-end identity/GAN/Gradio application launch",
+    "full PublicTest or any new PrivateTest assessment"
+  ],
+  "new_training": false,
+  "original_formal_research_files_changed": false
+}

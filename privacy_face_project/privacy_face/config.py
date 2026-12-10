@@ -25,3 +25,10 @@ def path(key: str, default: str) -> Path:
         raise ValueError(f"Configured path {key!r} must be a string")
     configured = Path(value).expanduser()
     return configured if configured.is_absolute() else PROJECT_ROOT / configured
+
+
+def section(name: str) -> dict[str, Any]:
+    value = _load().get(name, {})
+    if not isinstance(value, dict):
+        raise ValueError(f"config.json section {name!r} must be an object")
+    return value

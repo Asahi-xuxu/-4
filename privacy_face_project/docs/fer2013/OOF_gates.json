@@ -1,0 +1,295 @@
+{
+  "full": {
+    "eligible": false,
+    "failures": [
+      "fear.precision_pp",
+      "sad.recall_pp"
+    ],
+    "checks": [
+      {
+        "constraint": "accuracy_pp",
+        "delta": 0.7522986904430207,
+        "limit": -0.2,
+        "pass": true
+      },
+      {
+        "constraint": "macro_f1_pp",
+        "delta": 0.6432868043930728,
+        "limit": 0.3,
+        "pass": true
+      },
+      {
+        "constraint": "fear.precision_pp",
+        "delta": -1.0978640410204799,
+        "limit": -1,
+        "pass": false
+      },
+      {
+        "constraint": "fear.recall_pp",
+        "delta": 3.427419354838712,
+        "limit": 2,
+        "pass": true
+      },
+      {
+        "constraint": "fear.f1_pp",
+        "delta": 1.670144573528698,
+        "limit": 0.5,
+        "pass": true
+      },
+      {
+        "constraint": "sad.precision_pp",
+        "delta": 1.9488556863435758,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "sad.recall_pp",
+        "delta": -0.6125574272588086,
+        "limit": 2,
+        "pass": false
+      },
+      {
+        "constraint": "sad.f1_pp",
+        "delta": 0.6411637931034497,
+        "limit": 0.5,
+        "pass": true
+      },
+      {
+        "constraint": "angry.precision_pp",
+        "delta": -0.3919412620153939,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "angry.recall_pp",
+        "delta": 2.1413276231263434,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "angry.f1_pp",
+        "delta": 0.8533917588863904,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "neutral.precision_pp",
+        "delta": 1.0697199376444644,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "neutral.recall_pp",
+        "delta": -0.16474464579901982,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "neutral.f1_pp",
+        "delta": 0.538414018806177,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "happy.precision_pp",
+        "delta": 1.2431741605669844,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "happy.recall_pp",
+        "delta": 0.6703910614525244,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "happy.f1_pp",
+        "delta": 0.9612811181883507,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "surprise.precision_pp",
+        "delta": 0.7759309269331771,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "surprise.recall_pp",
+        "delta": 0.0,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "surprise.f1_pp",
+        "delta": 0.4009366419029381,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "disgust.tp_images",
+        "delta": -1.0,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "disgust.fp_images",
+        "delta": -1.0,
+        "limit": 1,
+        "pass": true
+      },
+      {
+        "constraint": "disgust.f1_pp",
+        "delta": -0.5623242736644829,
+        "limit": -2,
+        "pass": true
+      }
+    ]
+  },
+  "no_training_overlap": {
+    "eligible": false,
+    "failures": [
+      "sad.recall_pp"
+    ],
+    "checks": [
+      {
+        "constraint": "accuracy_pp",
+        "delta": 0.7857358718646124,
+        "limit": -0.2,
+        "pass": true
+      },
+      {
+        "constraint": "macro_f1_pp",
+        "delta": 0.6264991772484518,
+        "limit": 0.3,
+        "pass": true
+      },
+      {
+        "constraint": "fear.precision_pp",
+        "delta": -0.9255908582824768,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "fear.recall_pp",
+        "delta": 3.7861915367483343,
+        "limit": 2,
+        "pass": true
+      },
+      {
+        "constraint": "fear.f1_pp",
+        "delta": 2.016337246558042,
+        "limit": 0.5,
+        "pass": true
+      },
+      {
+        "constraint": "sad.precision_pp",
+        "delta": 1.9782543038357026,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "sad.recall_pp",
+        "delta": -0.6389776357827448,
+        "limit": 2,
+        "pass": false
+      },
+      {
+        "constraint": "sad.f1_pp",
+        "delta": 0.6450967190144263,
+        "limit": 0.5,
+        "pass": true
+      },
+      {
+        "constraint": "angry.precision_pp",
+        "delta": -0.3476611883691527,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "angry.recall_pp",
+        "delta": 2.2831050228310557,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "angry.f1_pp",
+        "delta": 0.9529945366457127,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "neutral.precision_pp",
+        "delta": 1.0876924564967028,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "neutral.recall_pp",
+        "delta": -0.170068027210879,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "neutral.f1_pp",
+        "delta": 0.5470981212951642,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "happy.precision_pp",
+        "delta": 1.267174706037133,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "happy.recall_pp",
+        "delta": 0.5773672055427226,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "happy.f1_pp",
+        "delta": 0.9280550774526608,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "surprise.precision_pp",
+        "delta": 0.7414253852800035,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "surprise.recall_pp",
+        "delta": 0.0,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "surprise.f1_pp",
+        "delta": 0.3883495145631133,
+        "limit": -0.5,
+        "pass": true
+      },
+      {
+        "constraint": "disgust.tp_images",
+        "delta": -1.0,
+        "limit": -1,
+        "pass": true
+      },
+      {
+        "constraint": "disgust.fp_images",
+        "delta": -1.0,
+        "limit": 1,
+        "pass": true
+      },
+      {
+        "constraint": "disgust.f1_pp",
+        "delta": -1.092436974789912,
+        "limit": -2,
+        "pass": true
+      }
+    ]
+  }
+}
