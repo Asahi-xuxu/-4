@@ -19,6 +19,20 @@ RetinaFace 检测
 
 组员的 FER 和身份模型保持冻结，只用于匿名化候选筛选和最终评价。
 
+## GitHub Release 下载
+
+完整的匿名化模型文件夹已上传为 Release 资源：
+
+<https://github.com/Asahi-xuxu/-4/releases/download/anonymization-model-v1.0.0/anonymization_model_bundle_20261213.zip>
+
+| 项目 | 内容 |
+|---|---|
+| 文件名 | `anonymization_model_bundle_20261213.zip` |
+| 大小 | 761,797,617 B |
+| SHA-256 | `737435A8D38455FE8CD8A3C4DCBDC51B076AE1FDFFCDB29D0DDC49BA29B3382F` |
+
+下载并解压后，可得到 `anonymization_model_bundle_20261213/` 文件夹。
+
 ## 2. 匿名化核心模型
 
 | 模型 | 文件 | 大小 | 作用 |
