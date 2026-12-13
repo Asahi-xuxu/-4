@@ -38,7 +38,7 @@ class EightBranchFER:
    name=r['name']
    if name not in active:continue
    if name in ['resnet34','cnn_noweight','cnn_weighted','efficientnet_b0']:
-    model=self.core.build_legacy(name,device=self.device)
+    model=self.core.build_legacy(name,device=self.device,checkpoint=r['checkpoint'])
     logits=torch.stack([model(v) for v in self.core.views(gray)]).mean(0)
    elif name=='yolo':
     from ultralytics import YOLO

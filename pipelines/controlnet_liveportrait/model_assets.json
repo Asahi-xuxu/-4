@@ -1,0 +1,237 @@
+{
+  "assets": [
+    {
+      "scope": "generation",
+      "root": "controlnet_model",
+      "relative_path": "config.json",
+      "sha256": "aa6fecc8745c0d0b26f0d2ca0f686600c8b33177c667d44eb41a51e56e44a697",
+      "bytes": 999
+    },
+    {
+      "scope": "generation",
+      "root": "controlnet_model",
+      "relative_path": "diffusion_pytorch_model.fp16.safetensors",
+      "sha256": "b25b1125e870275550b2a7de289056cb3c236c01c293bd5ba883657b1c006e3e",
+      "bytes": 722598642
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "config.json",
+      "sha256": "669f6581087fac5b16c44e42c58b359a35eadf2af5691d7945480bd7ceac8e6d",
+      "bytes": 748
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "model_index.json",
+      "sha256": "636d700de8970a70f02b91d433ad949dc2ceb750f39ba0cf2cf39ef0b0b9d1e4",
+      "bytes": 548
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "feature_extractor/preprocessor_config.json",
+      "sha256": "2a1da83b5e1032aaeef397552ddb408dca0d8cd1dc58f61bf6abf38d6f33a0a2",
+      "bytes": 342
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "safety_checker/config.json",
+      "sha256": "d69bd41b02b5e8f4d3b148871ce03b1eaf108467ee3c505fe67b5b814ca3109e",
+      "bytes": 4777
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "safety_checker/model.fp16.safetensors",
+      "sha256": "08902f19b1cfebd7c989f152fc0507bef6898c706a91d666509383122324b511",
+      "bytes": 608018440
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "scheduler/scheduler_config.json",
+      "sha256": "8b457848b74deeeab2a967b75048dd2cb6f393cfc17751eca1b5ec655cff0183",
+      "bytes": 313
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "text_encoder/config.json",
+      "sha256": "845df614cb9327ae7bbea027316246fae917827407da6df13572e41b5f93b4cc",
+      "bytes": 617
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "text_encoder/model.fp16.safetensors",
+      "sha256": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e",
+      "bytes": 246144864
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "tokenizer/merges.txt",
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "bytes": 524619
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "tokenizer/special_tokens_map.json",
+      "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac",
+      "bytes": 472
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "tokenizer/tokenizer_config.json",
+      "sha256": "00439066fcba73de57644cf41e4e3b9f2dbb09d7f3fc2005898ba52399045882",
+      "bytes": 806
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "tokenizer/vocab.json",
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "bytes": 1059962
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "unet/config.json",
+      "sha256": "669f6581087fac5b16c44e42c58b359a35eadf2af5691d7945480bd7ceac8e6d",
+      "bytes": 748
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "sha256": "24b788b4a777748377cc20364eea4ae113c8c42f4468c16bc8c02fdae5492af9",
+      "bytes": 1719154104
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "vae/config.json",
+      "sha256": "4cd0ce4803567837175fbb8412689fe77d069c1ef8171beb83979db309a8bad5",
+      "bytes": 552
+    },
+    {
+      "scope": "generation",
+      "root": "inpaint_model",
+      "relative_path": "vae/diffusion_pytorch_model.fp16.safetensors",
+      "sha256": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c",
+      "bytes": 167335342
+    },
+    {
+      "scope": "identity",
+      "root": "identity_models",
+      "relative_path": "det_10g.onnx",
+      "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "bytes": 16923827
+    },
+    {
+      "scope": "identity",
+      "root": "identity_models",
+      "relative_path": "w600k_r50.onnx",
+      "sha256": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43",
+      "bytes": 174383860
+    }
+  ],
+  "generation_revisions": {
+    "stable_diffusion": "8a4288a76071f7280aedbdb3253bdb9e9d5d84bb",
+    "controlnet": "9ae9f970358db89e211b87c915f9535c6686d5ba"
+  },
+  "note": "No weights are distributed; point config to the exact existing licensed assets.",
+  "liveportrait": {
+    "commit": "9b294b3d0536135442ea73cb01e6cb3ca7029dd3",
+    "revision": "82a4fa6735ca58432b6ce39301b4b9ee066dea47",
+    "weights": {
+      "base_models/appearance_feature_extractor.pth": "5279bb8654293dbdf327030b397f107237dd9212fb11dd75b83dfb635211ceb5",
+      "base_models/motion_extractor.pth": "251e6a94ad667a1d0c69526d292677165110ef7f0cf0f6d199f0e414e8aa0ca5",
+      "base_models/spade_generator.pth": "4780afc7909a9f84e24c01d73b31a555ef651521a1fe3b2429bd04534d992aee",
+      "base_models/warping_module.pth": "2f61a6f265fe344f14132364859a78bdbbc2068577170693da57fb96d636e282",
+      "retargeting_models/stitching_retargeting_module.pth": "3652d5a3f95099141a56986aaddec92fadf0a73c87a20fac9a2c07c32b28b611"
+    },
+    "source_files": {
+      "src/live_portrait_wrapper.py": "d6eb64875ad76a7067758a995d6ba9d664dc374f63bccf3aedfe47c134607542",
+      "src/config/base_config.py": "7a6e7f0a8fdc39182cdb29624dd294ad8b79191bb8e08d2d628d11903de4295c",
+      "src/config/inference_config.py": "ac4e6eaa6cc00569cf23dbb7d831e4a991ed77225f96f9ae9041f78afc711315",
+      "src/config/models.yaml": "da135e5d5104441675411caba2ededdf26606bfa8a511a2504018d2d149512c4",
+      "src/utils/camera.py": "8f8f5c31d688c8a67b0497430fe0fa96b1d268fa446b9fd495cb923dc55eb003",
+      "src/utils/helper.py": "711d0fe1ee8c52544ebd6e905050f68cf3a57f020331992f1ab0ff1ee77b418f",
+      "src/utils/rprint.py": "8697fd45b0bd42535eb0c93b5c68472c654f93704ab2f858e95d2bef0b106ece",
+      "src/utils/timer.py": "cd3730a33be825f81ccb3dd14e9c60a71614e185a9f78211ecf6aa6e83aad88f",
+      "src/utils/retargeting_utils.py": "7fc23200a586880496182def6ba5ffbbac489533784fded807ad1a47dd44661d",
+      "src/utils/resources/lip_array.pkl": "2d61aab1cc37a2741f4774fe9963b2db2566e063f798b1d28d791dd119352738",
+      "src/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/modules/appearance_feature_extractor.py": "106131d0f20036d9418167911c63eddfd901552c9942d8c55c92afc6e41bc7c1",
+      "src/modules/convnextv2.py": "477a1c0005d6d126ed29dee8cba387a7993050f67d0ac88a80381ac7a879c4c3",
+      "src/modules/dense_motion.py": "941cef6bf200a600c0e58e0a8e119eecfb1224e02b1fdc80e871817db28f427f",
+      "src/modules/motion_extractor.py": "9c2397ce43c81bd38377dfb539765bb51f3999c58b72c61309724a5fc0fb66a0",
+      "src/modules/spade_generator.py": "2c8efda8979a0eb3f68c6fa0e1185e4360b42319c078d5420b5bb72255d7785a",
+      "src/modules/stitching_retargeting_network.py": "6c6c3f4114b66e4682181651e6e334385418eca6d278812e67f71cc380243106",
+      "src/modules/util.py": "15c209b3951ff7b739fb5b7c518711005dffb298e4afc2fbdeb49b528f9a177f",
+      "src/modules/warping_network.py": "0ed1c96263c58e0be8cae8a921a83ed777bcf561e67f060c5b1364e2b00b1f3f"
+    }
+  },
+  "fer": {
+    "classes": [
+      "angry",
+      "disgust",
+      "fear",
+      "happy",
+      "sad",
+      "surprise",
+      "neutral"
+    ],
+    "ddam_temperature": 1.4684521640006252,
+    "weights_eight": {
+      "yolo": 0.285,
+      "resnet34": 0.038000000000000006,
+      "cnn_noweight": 0.07600000000000001,
+      "cnn_weighted": 0.038000000000000006,
+      "efficientnet_b0": 0.038000000000000006,
+      "ddamfnpp": 0.475,
+      "resnet18_new40": 0.025,
+      "resnet18_new60": 0.025
+    },
+    "members": {
+      "resnet34": {
+        "file": "resnet34.pt",
+        "sha256": "735dded8aeafa50f239a144ed6aece95d3774629b26c67cc545b84022baab35e"
+      },
+      "cnn_noweight": {
+        "file": "cnn_noweight.pt",
+        "sha256": "e58c5f3c04730465f40f0553453e000bf50441972af3e053c087f16e1b6ac1ec"
+      },
+      "cnn_weighted": {
+        "file": "cnn_weighted.pt",
+        "sha256": "56dbe7ae1951229178663e76fffb8ba2d26b32458566b0d8516ebf5d4af7ace0"
+      },
+      "efficientnet_b0": {
+        "file": "efficientnet_b0.pt",
+        "sha256": "5da729ab5fe7e2626e3468935bd86e4f8e04db07200a05a40f2d8745bb5b8a86"
+      },
+      "yolo": {
+        "file": "yolo.pt",
+        "sha256": "7dd6aff56ba5fb0d319da4430232248914cd13f17440181319f8fa913634e4b0"
+      },
+      "ddamfnpp": {
+        "file": "ddamfnpp.pth",
+        "sha256": "61d239159eb647f7733c34379aef0206de676fcaaa1cdb23abb2a4070cb809d8"
+      },
+      "resnet18_new40": {
+        "file": "resnet18_new40.pt",
+        "sha256": "0f61b4bf854631ebdc2bfe9e1be5e50d0f06a17de66e61fac80a3027afae7275"
+      },
+      "resnet18_new60": {
+        "file": "resnet18_new60.pt",
+        "sha256": "699e5fb19d912a7e6f3c9f479456d5a894c6b21b3b06e03788fec92532ec94dc"
+      }
+    }
+  }
+}

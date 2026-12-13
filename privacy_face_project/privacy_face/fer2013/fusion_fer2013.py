@@ -5,8 +5,9 @@ from torchvision import models
 ROOT=Path(__file__).resolve().parents[2]/'.models/emotion'
 from . import legacy_model as legacy_module
 CLASSES=['angry','disgust','fear','happy','sad','surprise','neutral']
-def build_legacy(tag, device="cuda"):
-    ck = torch.load(ROOT / "weights" / f"{tag}.pt", map_location="cpu", weights_only=True)
+def build_legacy(tag, device="cuda", *, checkpoint=None):
+    checkpoint = Path(checkpoint) if checkpoint is not None else ROOT / "weights" / f"{tag}.pt"
+    ck = torch.load(checkpoint, map_location="cpu", weights_only=True)
     name = ck["model"]
     if name == "cnn":
         model = legacy_module.BaselineCNN()

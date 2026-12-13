@@ -1,0 +1,12 @@
+# Install PyTorch and torchvision with the appropriate CUDA build for this environment first.
+numpy==2.2.6
+Pillow==12.3.0
+opencv-python==4.14.0.94
+filelock
+face-alignment==1.5.0
+diffusers==0.41.0
+transformers==5.19.0
+accelerate==1.15.0
+safetensors==0.8.0
+onnxruntime==1.23.2
+insightface==2.0

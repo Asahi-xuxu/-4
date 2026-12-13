@@ -1,0 +1,16 @@
+{
+  "inpaint_model": "models/sd15-inpainting",
+  "controlnet_model": "models/controlnet-openpose",
+  "liveportrait_source": "vendor/LivePortrait",
+  "liveportrait_weights": "models/LivePortrait/liveportrait",
+  "identity_models": "../../privacy_face_project/.models/identity/models/buffalo_l",
+  "fer_weights": "../../privacy_face_project/.models/emotion/weights",
+  "torch_hub": "",
+  "fan_device": "cuda",
+  "repair_device": "cuda",
+  "fer_device": "cuda",
+  "fer_graph": true,
+  "condition_cache": true,
+  "python": {},
+  "pythonpath": {}
+}

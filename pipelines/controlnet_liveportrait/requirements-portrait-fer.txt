@@ -1,0 +1,11 @@
+# Install PyTorch and torchvision with the appropriate CUDA build for this environment first.
+numpy==1.26.4
+Pillow==12.3.0
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+filelock
+mediapipe==0.10.21
+scipy
+PyYAML
+rich
+ultralytics==8.4.185
